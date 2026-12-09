@@ -155,15 +155,6 @@ You can also find the information of this paper in the `publications` page [here
 AnmTest.exe brachio.gif r
 {% endhighlight %}
 
-## [A name card design template for staff of Animation School in CUC](https://github.com/hanhonglei/CUCAnimaNameCard)
-![]({{site.url}}/Images/Proj/namecard.jpg){:width="300px"}
-
-A name card design used for staff in Animation School in CUC.
-
-The file can be open in [Adobe Illustrator](https://www.adobe.com/cn/products/illustrator.html?promoid=PGRQQLFS&mv=other)
-
-The design elements are all from the others or internet.
-
 ## [Word Formatting](https://github.com/hanhonglei/WordFormatting)
 ![]({{site.url}}/Images/Proj/Word.jpg){:width="300px"}
 
